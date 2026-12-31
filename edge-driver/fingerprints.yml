@@ -1,0 +1,6 @@
+lanManufacturer:
+  - id: "wajo357-lutron-bridge"
+    deviceLabel: "Lutron Local Bridge"
+    manufacturer: "Wajo357"
+    model: "Lutron LEAP Bridge"
+    deviceProfileName: lutron-bridge-v1

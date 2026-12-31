@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+*_secrets.json
+*.key
+*.crt
+*.csr
+*.pem
+.DS_Store

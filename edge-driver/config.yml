@@ -1,0 +1,5 @@
+name: 'Lutron Caseta Local Bridge'
+packageKey: 'wajo357-lutron-leap-v1'
+permissions:
+  lan: {}
+  discovery: {}
