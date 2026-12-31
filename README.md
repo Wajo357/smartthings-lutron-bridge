@@ -21,7 +21,7 @@ Run your Lutron Caséta Smart Bridge (`L-BDG2` or `L-BDGPRO2`) **100% locally** 
 1. Reserve a static DHCP IP for your Lutron Caséta Bridge in your router settings.
 2. Clone this repository and run the installer:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Wajo357/smartthings-lutron-bridge
    cd smartthings-lutron-bridge/bridge
    chmod +x install.sh
    ./install.sh
