@@ -6,7 +6,7 @@ Run your Lutron Caséta Smart Bridge (`L-BDG2` or `L-BDGPRO2`) **100% locally** 
 
 ## Quick Links
 - **GitHub Repository:** [https://github.com/Wajo357/smartthings-lutron-bridge](https://github.com/Wajo357/smartthings-lutron-bridge)
-- **SmartThings Edge Driver Channel:** [Install via SmartThings Channel (`9ad14999-5920-49e0-a3ee-38141d82f5d6`)](https://smartthings.com/invite/WnllK5ZN382K/channels/9ad14999-5920-49e0-a3ee-38141d82f5d6)
+- **SmartThings Edge Driver Channel:** [Install via SmartThings Channel (`9ad14999-5920-49e0-a3ee-38141d82f5d6`)](https://smartthings.com/invite/WnllK5ZN382K/invite/WnllK5ZN382K)
 - **Edge Driver Source Code:** [`edge-driver/`](https://github.com/Wajo357/smartthings-lutron-bridge/tree/main/edge-driver)
 - **Raspberry Pi LEAP Bridge Source Code:** [`bridge/`](https://github.com/Wajo357/smartthings-lutron-bridge/tree/main/bridge)
 - **License:** [MIT License](https://github.com/Wajo357/smartthings-lutron-bridge/blob/main/LICENSE)
@@ -41,7 +41,7 @@ Run your Lutron Caséta Smart Bridge (`L-BDG2` or `L-BDGPRO2`) **100% locally** 
    ```
 
 ### 2. SmartThings Edge Driver Setup
-1. Open the [Wajo357 Shared Edge Channel](https://smartthings.com/invite/WnllK5ZN382K/channels/9ad14999-5920-49e0-a3ee-38141d82f5d6) (`9ad14999-5920-49e0-a3ee-38141d82f5d6`), enroll your SmartThings Hub, and install **Lutron Caseta Local Bridge**.
+1. Open the [Wajo357 Shared Edge Channel](https://smartthings.com/invite/WnllK5ZN382K/invite/WnllK5ZN382K) (`9ad14999-5920-49e0-a3ee-38141d82f5d6`), enroll your SmartThings Hub, and install **Lutron Caseta Local Bridge**.
 2. Open the SmartThings mobile app and tap **+ → Add device → Scan for nearby devices**.
 3. **Lutron Local Bridge** and all paired Caséta dimmers/switches will appear automatically.
 
